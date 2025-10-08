@@ -1,0 +1,23 @@
+# Ejemplos de frases para el Proyecto 2 - CYK
+# Líneas que comienzan con # son comentarios
+
+# === FRASES ACEPTADAS - SEMÁNTICAMENTE CORRECTAS ===
+she eats a cake
+the cat drinks the beer
+he cooks the meat
+she cuts a cake with a knife
+the dog eats the soup
+
+# === FRASES ACEPTADAS - SEMÁNTICAMENTE INCORRECTAS ===
+the fork eats a dog
+a spoon drinks the oven
+the knife cooks the beer
+a cat cuts the fork with a spoon
+the cake drinks a dog
+
+# === FRASES NO ACEPTADAS - SINTÁCTICAMENTE INCORRECTAS ===
+eats she cake
+the cat the dog
+a with knife
+drinks beer the
+he she eats
