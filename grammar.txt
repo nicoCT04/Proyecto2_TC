@@ -1,0 +1,27 @@
+# ============================================================
+# GRAMÁTICA DE PRUEBA - NO está en CNF
+# ============================================================
+# Esta gramática tiene varios problemas que deben corregirse:
+# 1. Producciones unitarias (A -> B)
+# 2. Producciones largas (A -> B C D)
+# 3. Producciones mixtas (A -> a B)
+# ============================================================
+
+[VARIABLES]
+S NP VP V N Det Noun
+
+[TERMINALS]
+cat dog eats drinks a the
+
+[RULES]
+S -> NP VP
+NP -> Det Noun
+NP -> Noun
+Noun -> N
+VP -> V NP
+V -> eats | drinks
+N -> cat | dog
+Det -> a | the
+
+[START_SYMBOL]
+S
